@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f5ee">
+  <meta name="description" content="دعوة زفاف ضياء وأسماء — بكل الحب ندعوكم لمشاركتنا أجمل أيام العمر.">
+  <title>ضياء & أسماء | دعوة زفاف</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
+  <section class="opening-screen" id="openingScreen" aria-label="افتح دعوة الزفاف">
+    <div class="opening-ornament ornament-top" aria-hidden="true">❧</div>
+    <div class="opening-card">
+      <span class="eyebrow">دعوة حب • دعوة عمر</span>
+      <div class="mini-floral" aria-hidden="true">✧ ❀ ✧</div>
+      <p class="opening-line" data-config="openingLine">بكل الحب ندعوكم لمشاركتنا أجمل أيام العمر</p>
+      <h1 class="opening-names"><span data-config="groomName">ضياء</span><i>&</i><span data-config="brideName">أسماء</span></h1>
+      <div class="gold-rule"><span>✦</span></div>
+      <button class="open-invitation" id="openInvitation" type="button">
+        <span>افتح دعوة الفرح</span><b aria-hidden="true">←</b>
+      </button>
+      <p class="opening-foot">بكل الود ننتظر مشاركتكم فرحتنا</p>
+    </div>
+    <div class="opening-ornament ornament-bottom" aria-hidden="true">❧</div>
+  </section>
+
+  <main id="invitationContent" class="invitation-content" aria-hidden="true">
+    <header class="hero section-shell">
+      <div class="hero-kicker reveal"><span></span> حكاية حب وبداية عمر <span></span></div>
+      <h1 class="hero-names reveal">
+        <span data-config="groomName">ضياء</span>
+        <em>&</em>
+        <span data-config="brideName">أسماء</span>
+      </h1>
+      <p class="hero-quote reveal" data-config="invitationLine">وبين كل القلوب اختار القلب قلبه، وابتدت حكاية عمر جديد</p>
+      <div class="hero-photo-wrap reveal">
+        <div class="photo-frame">
+          <div class="photo-inner">
+            <img id="coupleImage" src="assets/images/wedding-couple.png" alt="صورة ضياء وأسماء في يوم زفافهما">
+          </div>
+          <span class="frame-corner corner-one"></span><span class="frame-corner corner-two"></span>
+          <span class="frame-corner corner-three"></span><span class="frame-corner corner-four"></span>
+        </div>
+        <span class="photo-caption">ضياء ♡ أسماء</span>
+      </div>
+      <div class="scroll-cue reveal"><span></span> تفاصيل يومنا الجميل</div>
+      <div class="hero-leaf leaf-left" aria-hidden="true">❧</div>
+      <div class="hero-leaf leaf-right" aria-hidden="true">❧</div>
+    </header>
+
+    <section class="details-section section-shell">
+      <div class="section-heading reveal">
+        <span class="section-kicker">يوم من العمر</span>
+        <h2>يسعدنا حضوركم ومشاركتنا فرحتنا</h2>
+        <p>فرحتنا لا تكتمل إلا بوجود الأحباب</p>
+        <div class="heading-flourish">— ✧ —</div>
+      </div>
+      <div class="details-grid">
+        <article class="detail-card reveal">
+          <span class="detail-icon">✧</span><span class="detail-label">التاريخ</span>
+          <strong id="weddingDateText">أضف تاريخ الفرح هنا</strong>
+        </article>
+        <article class="detail-card reveal">
+          <span class="detail-icon">☼</span><span class="detail-label">اليوم</span>
+          <strong data-config="weddingDay">أضف اليوم هنا</strong>
+        </article>
+        <article class="detail-card reveal">
+          <span class="detail-icon">◷</span><span class="detail-label">الساعة</span>
+          <strong data-config="weddingTime">أضف الساعة هنا</strong>
+        </article>
+      </div>
+      <div class="countdown-panel reveal">
+        <div class="countdown-title">الوقت المتبقي حتى لقائنا</div>
+        <div class="countdown" id="countdown">
+          <div class="count-unit"><b id="days">00</b><span>يوم</span></div>
+          <i>:</i>
+          <div class="count-unit"><b id="hours">00</b><span>ساعة</span></div>
+          <i>:</i>
+          <div class="count-unit"><b id="minutes">00</b><span>دقيقة</span></div>
+          <i>:</i>
+          <div class="count-unit"><b id="seconds">00</b><span>ثانية</span></div>
+        </div>
+        <p class="countdown-note" id="countdownNote">موعدنا قريبًا</p>
+      </div>
+    </section>
+
+    <section class="venue-section section-shell">
+      <div class="venue-card reveal">
+        <div class="venue-decoration" aria-hidden="true">❀</div>
+        <span class="section-kicker">على موعد مع الفرح</span>
+        <h2>مكان لقائنا</h2>
+        <div class="venue-divider">✧</div>
+        <h3 id="venueName">أضف اسم القاعة هنا</h3>
+        <p id="venueAddress">أضف عنوان القاعة هنا</p>
+        <a class="map-button is-hidden" id="mapButton" href="#" target="_blank" rel="noopener noreferrer">
+          افتح الموقع على الخريطة <span aria-hidden="true">↗</span>
+        </a>
+        <p class="map-placeholder" id="mapPlaceholder">سيتم إضافة موقع القاعة قريبًا</p>
+      </div>
+    </section>
+
+    <footer class="closing-section">
+      <div class="closing-ornament">❧</div>
+      <span class="section-kicker">من القلب إلى القلب</span>
+      <h2>وجودكم يكمل فرحتنا</h2>
+      <p>ننتظركم لنحتفل معًا ببداية أجمل حكاية</p>
+      <div class="closing-names"><span data-config="groomName">ضياء</span> <i>&</i> <span data-config="brideName">أسماء</span> <b>♥</b></div>
+      <small>بكل الحب… ننتظركم</small>
+    </footer>
+  </main>
+
+  <div class="music-control" id="musicControl" aria-label="التحكم في الموسيقى">
+    <button id="musicToggle" type="button" aria-label="تشغيل الموسيقى" title="تشغيل / إيقاف الموسيقى">♫</button>
+    <div class="volume-wrap">
+      <label for="musicVolume">الصوت</label>
+      <input id="musicVolume" type="range" min="0" max="1" step="0.05" value="0.65" aria-label="مستوى الصوت">
+    </div>
+  </div>
+  <audio id="weddingAudio" preload="none" loop></audio>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
